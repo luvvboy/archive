@@ -1,0 +1,5 @@
+# ключи Telegraph и токены VK — никогда не коммитить
+telegraph.json
+telegraph.json.tmp
+.token*
+out/
